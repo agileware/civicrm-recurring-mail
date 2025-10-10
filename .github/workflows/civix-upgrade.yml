@@ -1,0 +1,14 @@
+name: civix upgrade
+on:
+  push: {}
+  schedule:
+    - cron: '39 18 * * 3' # Thursday 4:39am AEDT
+
+jobs:
+  civix-upgrade:
+    uses: agileware/ci-workflows/.github/workflows/civix-upgrade.yml@main
+    secrets:
+      DOCKERHUB_USER: ${{ secrets.DOCKERHUB_USER }}
+      DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+    with:
+      EXTENSION_NAME: org.thirdsectordesign.civicrm-recurring-mail
