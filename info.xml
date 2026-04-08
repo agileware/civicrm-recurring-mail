@@ -22,7 +22,7 @@
   </compatibility>
   <civix>
     <namespace>CRM/Mailing/Recur</namespace>
-    <format>25.10.1</format>
+    <format>25.10.2</format>
   </civix>
   <mixins>
     <mixin>ang-php@1.0.0</mixin>
